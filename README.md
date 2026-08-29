@@ -38,3 +38,5 @@ This repository contains an interactive, animated 2D "City Scenery" built using 
 | Arnob Dutta Pollob | 221-15-5972[cite: 1] |
 | Sumaiya Akter | 221-15-5052[cite: 1] |
 | Raduan Md. Fojle Rabbi | 221-15-5447[cite: 1] |
+
+## Report Link : https://github.com/Pijus-Saha/Computer-Graphics_Projects_With_Glut/blob/main/CG_Project_Report.pdf
